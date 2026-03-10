@@ -3,6 +3,8 @@ import 'package:flutter/services.dart';
 import 'package:sicanting_template/screen/home_screen.dart';
 import 'package:sicanting_template/screen/login_screen.dart';
 import 'package:sicanting_template/screen/onboarding_screen.dart';
+import 'package:sicanting_template/screen/pokja_screen.dart';
+import 'package:sicanting_template/screen/user_screen.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
@@ -103,6 +105,8 @@ class MyApp extends StatelessWidget {
         '/': (context) => const OnboardingScreen(),
         '/login': (context) => const LoginScreen(),
         '/home': (context) => const HomeScreen(),
+        '/users': (context) => const UsersScreen(),
+        '/pokja': (context) => const PokjaScreen(),
       },
     );
   }
